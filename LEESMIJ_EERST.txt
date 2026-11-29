@@ -1,0 +1,9 @@
+DMV Experts Mobile 0.8 TEST
+Gebruik voor deze versie dezelfde HTTPS-appinstallatie/origin als voorheen, maar maak eerst een gecontroleerde ZIP-back-up van de bestaande dossiers en bewaar de vorige versie. Niet de browsergegevens wissen. Een aparte HTTPS-testlocatie heeft eigen browseropslag en vereist mogelijk opnieuw Dropbox OAuth-koppeling.
+- Dossiers: maak dossier op PC of A55. Haal dossiers op uit Dropbox in Sync. PC-aankondigingen bevatten enkel metadata.
+- Word-startdocument uitsluitend op pc.
+- Na alle opnamen en foto's: Expertise afsluiten en overzetten. Sla eerst de opname en notities op. Wacht tot Dropbox-upload en ontvangstbevestiging door pc. Alleen passende bevestiging voor de afgesloten revisie én ZIP SHA-256 archiveert. Bij offline of fout blijft dossier actief.
+- Archief houdt de lokale bestanden. Een wijziging maakt de expertise opnieuw actief; opnieuw afsluiten nodig.
+- Automatische sync werkt alleen zolang de webapp geopend is. WiFi-detectie hangt af van de browser; geen garantie op detectie van specifieke WiFi-netwerknamen.
+- Gebruik Werkstation 2.2.6, niet de oude losse ontvanger. Automatische AI uit tijdens test.
+- JavaScript syntactisch gecontroleerd; praktijkproef op A55/Dropbox vereist.
