@@ -1,9 +1,8 @@
-DMV Experts Mobile 0.8 TEST
-Gebruik voor deze versie dezelfde HTTPS-appinstallatie/origin als voorheen, maar maak eerst een gecontroleerde ZIP-back-up van de bestaande dossiers en bewaar de vorige versie. Niet de browsergegevens wissen. Een aparte HTTPS-testlocatie heeft eigen browseropslag en vereist mogelijk opnieuw Dropbox OAuth-koppeling.
-- Dossiers: maak dossier op PC of A55. Haal dossiers op uit Dropbox in Sync. PC-aankondigingen bevatten enkel metadata.
-- Word-startdocument uitsluitend op pc.
-- Na alle opnamen en foto's: Expertise afsluiten en overzetten. Sla eerst de opname en notities op. Wacht tot Dropbox-upload en ontvangstbevestiging door pc. Alleen passende bevestiging voor de afgesloten revisie én ZIP SHA-256 archiveert. Bij offline of fout blijft dossier actief.
-- Archief houdt de lokale bestanden. Een wijziging maakt de expertise opnieuw actief; opnieuw afsluiten nodig.
-- Automatische sync werkt alleen zolang de webapp geopend is. WiFi-detectie hangt af van de browser; geen garantie op detectie van specifieke WiFi-netwerknamen.
-- Gebruik Werkstation 2.2.6, niet de oude losse ontvanger. Automatische AI uit tijdens test.
-- JavaScript syntactisch gecontroleerd; praktijkproef op A55/Dropbox vereist.
+DMV Experts Mobile 0.9 TEST
+Maak eerst een gecontroleerde ZIP-back-up van lokale expertises en bewaar versie 0.8. Vervang de webbestanden op exact dezelfde bestaande HTTPS-locatie; wis geen browsergegevens en verwijder de app niet. Open opnieuw en controleer versie 0.9.
+Naam wijzigen: selecteer een lokaal dossier dat nog niet overgedragen of afgesloten is. De lokale bestandskoppelingen worden in één IndexedDB-transactie aangepast. Voor reeds gesynchroniseerde dossiers is hernoemen geblokkeerd totdat de PC-kant gecontroleerd is.
+Dossier verwijderen: herstelbare lokale verwijdering; gegevens blijven behouden. Verwijderd: selecteer dossier om te herstellen. PC en Dropbox worden niet gewist. Oude cloudpakketten voor een lokaal verwijderd dossier of afwijkende naam worden niet ingelezen en blijven in Dropbox.
+Actieve dossiers, Archief en Verwijderd tonen aantal en geselecteerde kleur. Een leeg nieuw dossier wordt niet automatisch geüpload bij openen.
+Gebruik Werkstation 2.2.10. Word-startdocument uitsluitend op PC. Bestaande IndexedDB database en Dropbox-koppeling blijven behouden bij dezelfde HTTPS-origin.
+Automatische synchronisatie blijft afhankelijk van browser en wifi-detectie; geen nieuwe achtergrondservice. Geen definitieve PC-archiefsynchronisatie of Dropbox-opruiming in deze update.
+JavaScript syntax gecontroleerd; praktijktest op A55 en Dropbox nog nodig.
